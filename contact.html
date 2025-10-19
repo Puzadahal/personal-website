@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Me - Sandip</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Playfair+Display:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <nav class="main-nav">
+        <div class="nav-container">
+          <div class="logo">
+            <div class="logo-icon">S</div>
+            <h1>Sandip</h1>
+          </div>
+          <ul class="nav-menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="education.html">Education</a></li>
+            <li><a href="experience.html">Experience</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-header">
+        <div class="container">
+          <h1>Get In Touch</h1>
+          <p>
+            I'd love to hear from you. Send me a message and I'll respond as
+            soon as possible.
+          </p>
+        </div>
+      </section>
+
+      <section class="page-content">
+        <div class="container">
+          <div class="form-container">
+            <form
+              id="contactForm"
+              action="mailto:sandipbhattarai6562@gmail.com"
+              method="post"
+              enctype="text/plain"
+            >
+              <div class="form-group">
+                <label for="name">Full Name *</label>
+                <input type="text" id="name" name="name" required />
+                <div class="error-message" id="nameError">
+                  Please enter your full name.
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" name="email" required />
+                <div class="error-message" id="emailError">
+                  Please enter a valid email address.
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" />
+              </div>
+
+              <div class="form-group">
+                <label for="subject">Subject *</label>
+                <select id="subject" name="subject" required>
+                  <option value="">Select a subject</option>
+                  <option value="general">General Inquiry</option>
+                  <option value="project">Project Discussion</option>
+                  <option value="collaboration">Collaboration</option>
+                  <option value="other">Other</option>
+                </select>
+                <div class="error-message" id="subjectError">
+                  Please select a subject.
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="message">Message *</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  placeholder="Tell me about your project or inquiry..."
+                  required
+                ></textarea>
+                <div class="error-message" id="messageError">
+                  Please enter your message.
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="budget">Budget Range (Optional)</label>
+                <select id="budget" name="budget">
+                  <option value="">Select budget range</option>
+                  <option value="under-1k">Under $1,000</option>
+                  <option value="1k-5k">$1,000 - $5,000</option>
+                  <option value="5k-10k">$5,000 - $10,000</option>
+                  <option value="over-10k">Over $10,000</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="timeline">Project Timeline (Optional)</label>
+                <select id="timeline" name="timeline">
+                  <option value="">Select timeline</option>
+                  <option value="asap">ASAP</option>
+                  <option value="1-month">Within 1 month</option>
+                  <option value="2-3-months">2-3 months</option>
+                  <option value="flexible">Flexible</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label>
+                  <input type="checkbox" id="newsletter" name="newsletter" />
+                  Subscribe to my newsletter for web development tips and
+                  updates
+                </label>
+              </div>
+
+              <button
+                type="submit"
+                class="btn btn-primary"
+                style="width: 100%; padding: 15px; font-size: 18px"
+              >
+                Send Message
+              </button>
+            </form>
+          </div>
+
+          <div style="margin-top: 60px; text-align: center">
+            <h3>Other Ways to Reach Me</h3>
+            <div
+              style="
+                display: flex;
+                justify-content: center;
+                gap: 40px;
+                margin-top: 30px;
+                flex-wrap: wrap;
+              "
+            >
+              <div>
+                <h4>Email</h4>
+                <p>sandipbhattarai6562@gmail.com</p>
+              </div>
+              <div>
+                <h4>Phone</h4>
+                <p>0428186003</p>
+              </div>
+              <div>
+                <h4>LinkedIn</h4>
+                <p>linkedin.com/in/sandipbhattarai</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>Sandip</h3>
+          <p>Web Developer & Digital Enthusiast</p>
+        </div>
+        <div class="footer-section">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>Connect</h4>
+          <ul>
+            <li><a href="mailto:sandipbhattarai6562@gmail.com">Email</a></li>
+            <li><a href="https://linkedin.com/in/sandipbhattarai">LinkedIn</a></li>
+            <li><a href="https://github.com/sandipbhattarai">GitHub</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 Sandip. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script>
+      // JavaScript Form Validation
+      document
+        .getElementById("contactForm")
+        .addEventListener("submit", function (e) {
+          e.preventDefault();
+
+          clearErrors();
+
+          let isValid = true;
+
+          // Validate name
+          const name = document.getElementById("name").value.trim();
+          if (name === "") {
+            showError("nameError", "Please enter your full name.");
+            isValid = false;
+          }
+
+          // Validate email
+          const email = document.getElementById("email").value.trim();
+          const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+          if (email === "") {
+            showError("emailError", "Please enter your email address.");
+            isValid = false;
+          } else if (!emailRegex.test(email)) {
+            showError("emailError", "Please enter a valid email address.");
+            isValid = false;
+          }
+
+          // Validate subject
+          const subject = document.getElementById("subject").value;
+          if (subject === "") {
+            showError("subjectError", "Please select a subject.");
+            isValid = false;
+          }
+
+          // Validate message
+          const message = document.getElementById("message").value.trim();
+          if (message === "") {
+            showError("messageError", "Please enter your message.");
+            isValid = false;
+          } else if (message.length < 10) {
+            showError(
+              "messageError",
+              "Message must be at least 10 characters long."
+            );
+            isValid = false;
+          }
+
+          if (isValid) {
+            alert("Thank you for your message! I will get back to you soon.");
+
+            console.log("Form submitted successfully");
+            console.log("Form data:", {
+              name: name,
+              email: email,
+              phone: document.getElementById("phone").value,
+              subject: subject,
+              message: message,
+              budget: document.getElementById("budget").value,
+              timeline: document.getElementById("timeline").value,
+              newsletter: document.getElementById("newsletter").checked,
+            });
+          }
+        });
+
+      function showError(errorId, message) {
+        const errorElement = document.getElementById(errorId);
+        errorElement.textContent = message;
+        errorElement.style.display = "block";
+      }
+
+      function clearErrors() {
+        const errorElements = document.querySelectorAll(".error-message");
+        errorElements.forEach((element) => {
+          element.style.display = "none";
+        });
+      }
+
+      // Real-time validation
+      document.getElementById("name").addEventListener("blur", function () {
+        if (this.value.trim() === "") {
+          showError("nameError", "Please enter your full name.");
+        } else {
+          document.getElementById("nameError").style.display = "none";
+        }
+      });
+
+      document.getElementById("email").addEventListener("blur", function () {
+        const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        if (this.value.trim() === "") {
+          showError("emailError", "Please enter your email address.");
+        } else if (!emailRegex.test(this.value)) {
+          showError("emailError", "Please enter a valid email address.");
+        } else {
+          document.getElementById("emailError").style.display = "none";
+        }
+      });
+
+      document.getElementById("message").addEventListener("blur", function () {
+        if (this.value.trim() === "") {
+          showError("messageError", "Please enter your message.");
+        } else if (this.value.trim().length < 10) {
+          showError(
+            "messageError",
+            "Message must be at least 10 characters long."
+          );
+        } else {
+          document.getElementById("messageError").style.display = "none";
+        }
+      });
+    </script>
+  </body>
+</html>

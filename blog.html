@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - Sandip</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="main-nav">
+            <div class="nav-container">
+                <div class="logo">
+                    <div class="logo-icon">S</div>
+                    <h1>Sandip</h1>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="skills.html">Skills</a></li>
+                    <li><a href="education.html">Education</a></li>
+                    <li><a href="experience.html">Experience</a></li>
+                    <li><a href="blog.html" class="active">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>My Blog</h1>
+                <p>Thoughts on web development, technology, and continuous learning</p>
+            </div>
+        </section>
+
+        <section class="page-content">
+            <div class="container">
+                <!-- Featured Post -->
+                <div style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 60px; border-radius: 15px; margin-bottom: 40px; text-align: center;">
+                    <h2 style="font-family: 'Playfair Display', serif; font-size: 2.5rem; margin-bottom: 30px;">Featured Post</h2>
+                    <h3 style="font-size: 1.8rem; margin-bottom: 20px;">The Future of Web Development: Trends to Watch in 2024</h3>
+                    <p style="font-size: 1.2rem; opacity: 0.9; margin-bottom: 30px; max-width: 600px; margin-left: auto; margin-right: auto;">
+                        Exploring the latest trends and technologies that are shaping the future of web development, 
+                        from AI integration to progressive web apps.
+                    </p>
+                    <div style="display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; margin-bottom: 30px;">
+                        <span style="background: rgba(255,255,255,0.2); padding: 8px 16px; border-radius: 20px; font-size: 14px;">Web Development</span>
+                        <span style="background: rgba(255,255,255,0.2); padding: 8px 16px; border-radius: 20px; font-size: 14px;">Technology</span>
+                        <span style="background: rgba(255,255,255,0.2); padding: 8px 16px; border-radius: 20px; font-size: 14px;">Trends</span>
+                    </div>
+                    <a href="#" class="btn" style="background: white; color: #667eea; padding: 12px 30px; border-radius: 25px; text-decoration: none; font-weight: 500; transition: all 0.3s ease;" onmouseover="this.style.transform='translateY(-2px)'" onmouseout="this.style.transform='translateY(0)'">Read More</a>
+                </div>
+
+                <!-- Blog Posts Grid -->
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 40px; margin-bottom: 60px;">
+                    <!-- Blog Post 1 -->
+                    <div style="background: white; border-radius: 15px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.1); transition: transform 0.3s ease;" onmouseover="this.style.transform='translateY(-5px)'" onmouseout="this.style.transform='translateY(0)'">
+                        <div style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); padding: 30px; text-align: center; color: white;">
+                            <div style="font-size: 3rem; margin-bottom: 15px;">🎨</div>
+                            <h3 style="margin-bottom: 10px; color: white; font-size: 1.3rem;">CSS Grid vs Flexbox: When to Use Which</h3>
+                        </div>
+                        <div style="padding: 30px;">
+                            <div style="display: flex; gap: 10px; margin-bottom: 15px; flex-wrap: wrap;">
+                                <span style="background: #e8f4fd; color: #667eea; padding: 5px 12px; border-radius: 20px; font-size: 14px;">CSS</span>
+                                <span style="background: #e8f4fd; color: #667eea; padding: 5px 12px; border-radius: 20px; font-size: 14px;">Layout</span>
+                            </div>
+                            <p style="color: #666; line-height: 1.6; margin-bottom: 20px;">
+                                A comprehensive comparison of CSS Grid and Flexbox, helping you choose the right layout method for your projects.
+                            </p>
+                            <div style="display: flex; justify-content: space-between; align-items: center;">
+                                <span style="color: #999; font-size: 14px;">March 15, 2024</span>
+                                <a href="#" style="color: #667eea; text-decoration: none; font-weight: 500;">Read More →</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Blog Post 2 -->
+                    <div style="background: white; border-radius: 15px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.1); transition: transform 0.3s ease;" onmouseover="this.style.transform='translateY(-5px)'" onmouseout="this.style.transform='translateY(0)'">
+                        <div style="background: linear-gradient(135deg, #27ae60 0%, #2ecc71 100%); padding: 30px; text-align: center; color: white;">
+                            <div style="font-size: 3rem; margin-bottom: 15px;">💻</div>
+                            <h3 style="margin-bottom: 10px; color: white; font-size: 1.3rem;">JavaScript Best Practices for 2024</h3>
+                        </div>
+                        <div style="padding: 30px;">
+                            <div style="display: flex; gap: 10px; margin-bottom: 15px; flex-wrap: wrap;">
+                                <span style="background: #e8f5e8; color: #27ae60; padding: 5px 12px; border-radius: 20px; font-size: 14px;">JavaScript</span>
+                                <span style="background: #e8f5e8; color: #27ae60; padding: 5px 12px; border-radius: 20px; font-size: 14px;">Best Practices</span>
+                            </div>
+                            <p style="color: #666; line-height: 1.6; margin-bottom: 20px;">
+                                Essential JavaScript practices that every developer should know to write clean, maintainable code.
+                            </p>
+                            <div style="display: flex; justify-content: space-between; align-items: center;">
+                                <span style="color: #999; font-size: 14px;">March 10, 2024</span>
+                                <a href="#" style="color: #27ae60; text-decoration: none; font-weight: 500;">Read More →</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Blog Post 3 -->
+                    <div style="background: white; border-radius: 15px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.1); transition: transform 0.3s ease;" onmouseover="this.style.transform='translateY(-5px)'" onmouseout="this.style.transform='translateY(0)'">
+                        <div style="background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%); padding: 30px; text-align: center; color: white;">
+                            <div style="font-size: 3rem; margin-bottom: 15px;">📱</div>
+                            <h3 style="margin-bottom: 10px; color: white; font-size: 1.3rem;">Mobile-First Design Principles</h3>
+                        </div>
+                        <div style="padding: 30px;">
+                            <div style="display: flex; gap: 10px; margin-bottom: 15px; flex-wrap: wrap;">
+                                <span style="background: #fdeaea; color: #e74c3c; padding: 5px 12px; border-radius: 20px; font-size: 14px;">Responsive</span>
+                                <span style="background: #fdeaea; color: #e74c3c; padding: 5px 12px; border-radius: 20px; font-size: 14px;">Mobile</span>
+                            </div>
+                            <p style="color: #666; line-height: 1.6; margin-bottom: 20px;">
+                                Learn how to create websites that work perfectly on all devices using mobile-first design approach.
+                            </p>
+                            <div style="display: flex; justify-content: space-between; align-items: center;">
+                                <span style="color: #999; font-size: 14px;">March 5, 2024</span>
+                                <a href="#" style="color: #e74c3c; text-decoration: none; font-weight: 500;">Read More →</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Blog Post 4 -->
+                    <div style="background: white; border-radius: 15px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.1); transition: transform 0.3s ease;" onmouseover="this.style.transform='translateY(-5px)'" onmouseout="this.style.transform='translateY(0)'">
+                        <div style="background: linear-gradient(135deg, #9b59b6 0%, #8e44ad 100%); padding: 30px; text-align: center; color: white;">
+                            <div style="font-size: 3rem; margin-bottom: 15px;">⚡</div>
+                            <h3 style="margin-bottom: 10px; color: white; font-size: 1.3rem;">Web Performance Optimization Tips</h3>
+                        </div>
+                        <div style="padding: 30px;">
+                            <div style="display: flex; gap: 10px; margin-bottom: 15px; flex-wrap: wrap;">
+                                <span style="background: #f3e5f5; color: #9b59b6; padding: 5px 12px; border-radius: 20px; font-size: 14px;">Performance</span>
+                                <span style="background: #f3e5f5; color: #9b59b6; padding: 5px 12px; border-radius: 20px; font-size: 14px;">Optimization</span>
+                            </div>
+                            <p style="color: #666; line-height: 1.6; margin-bottom: 20px;">
+                                Practical techniques to improve your website's loading speed and user experience.
+                            </p>
+                            <div style="display: flex; justify-content: space-between; align-items: center;">
+                                <span style="color: #999; font-size: 14px;">February 28, 2024</span>
+                                <a href="#" style="color: #9b59b6; text-decoration: none; font-weight: 500;">Read More →</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Blog Post 5 -->
+                    <div style="background: white; border-radius: 15px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.1); transition: transform 0.3s ease;" onmouseover="this.style.transform='translateY(-5px)'" onmouseout="this.style.transform='translateY(0)'">
+                        <div style="background: linear-gradient(135deg, #f39c12 0%, #e67e22 100%); padding: 30px; text-align: center; color: white;">
+                            <div style="font-size: 3rem; margin-bottom: 15px;">🔧</div>
+                            <h3 style="margin-bottom: 10px; color: white; font-size: 1.3rem;">Git Workflow Best Practices</h3>
+                        </div>
+                        <div style="padding: 30px;">
+                            <div style="display: flex; gap: 10px; margin-bottom: 15px; flex-wrap: wrap;">
+                                <span style="background: #fef9e7; color: #f39c12; padding: 5px 12px; border-radius: 20px; font-size: 14px;">Git</span>
+                                <span style="background: #fef9e7; color: #f39c12; padding: 5px 12px; border-radius: 20px; font-size: 14px;">Workflow</span>
+                            </div>
+                            <p style="color: #666; line-height: 1.6; margin-bottom: 20px;">
+                                A guide to setting up an efficient Git workflow for team collaboration and project management.
+                            </p>
+                            <div style="display: flex; justify-content: space-between; align-items: center;">
+                                <span style="color: #999; font-size: 14px;">February 20, 2024</span>
+                                <a href="#" style="color: #f39c12; text-decoration: none; font-weight: 500;">Read More →</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Blog Post 6 -->
+                    <div style="background: white; border-radius: 15px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.1); transition: transform 0.3s ease;" onmouseover="this.style.transform='translateY(-5px)'" onmouseout="this.style.transform='translateY(0)'">
+                        <div style="background: linear-gradient(135deg, #34495e 0%, #2c3e50 100%); padding: 30px; text-align: center; color: white;">
+                            <div style="font-size: 3rem; margin-bottom: 15px;">♿</div>
+                            <h3 style="margin-bottom: 10px; color: white; font-size: 1.3rem;">Building Accessible Web Applications</h3>
+                        </div>
+                        <div style="padding: 30px;">
+                            <div style="display: flex; gap: 10px; margin-bottom: 15px; flex-wrap: wrap;">
+                                <span style="background: #ecf0f1; color: #34495e; padding: 5px 12px; border-radius: 20px; font-size: 14px;">Accessibility</span>
+                                <span style="background: #ecf0f1; color: #34495e; padding: 5px 12px; border-radius: 20px; font-size: 14px;">Inclusive Design</span>
+                            </div>
+                            <p style="color: #666; line-height: 1.6; margin-bottom: 20px;">
+                                Essential accessibility guidelines and techniques to make your websites usable for everyone.
+                            </p>
+                            <div style="display: flex; justify-content: space-between; align-items: center;">
+                                <span style="color: #999; font-size: 14px;">February 15, 2024</span>
+                                <a href="#" style="color: #34495e; text-decoration: none; font-weight: 500;">Read More →</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Newsletter Signup -->
+                <div style="background: #f8f9fa; padding: 60px; border-radius: 15px; text-align: center;">
+                    <h2 style="font-family: 'Playfair Display', serif; font-size: 2.5rem; margin-bottom: 30px; color: #333;">Stay Updated</h2>
+                    <p style="font-size: 1.2rem; margin-bottom: 40px; color: #666; max-width: 600px; margin-left: auto; margin-right: auto;">
+                        Subscribe to my newsletter for the latest insights on web development, technology trends, and career advice.
+                    </p>
+                    <div style="max-width: 400px; margin: 0 auto; display: flex; gap: 10px; flex-wrap: wrap;">
+                        <input type="email" placeholder="Enter your email" style="flex: 1; padding: 12px 15px; border: 2px solid #e1e8ed; border-radius: 8px; font-size: 16px; min-width: 200px;">
+                        <button class="btn btn-primary" style="padding: 12px 24px; border: none; border-radius: 8px; font-size: 16px; font-weight: 500; cursor: pointer; transition: all 0.3s ease;" onmouseover="this.style.transform='translateY(-2px)'" onmouseout="this.style.transform='translateY(0)'">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Sandip</h3>
+                <p>Web Developer & Digital Enthusiast</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Connect</h4>
+                <ul>
+                    <li><a href="mailto:sandipbhattarai6562@gmail.com">Email</a></li>
+                    <li><a href="https://linkedin.com/in/sandipbhattarai">LinkedIn</a></li>
+                    <li><a href="https://github.com/sandipbhattarai">GitHub</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Sandip. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Newsletter subscription functionality
+        document.querySelector('button').addEventListener('click', function() {
+            const email = document.querySelector('input[type="email"]').value;
+            if (email && email.includes('@')) {
+                alert('Thank you for subscribing to my newsletter!');
+                document.querySelector('input[type="email"]').value = '';
+            } else {
+                alert('Please enter a valid email address.');
+            }
+        });
+
+        // Add smooth scrolling for better UX
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
